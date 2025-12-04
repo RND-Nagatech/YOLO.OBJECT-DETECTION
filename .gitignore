@@ -1,0 +1,79 @@
+# === OS & Editor ===
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.log
+*.tmp
+*.cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter/IPython (if any)
+.ipynb_checkpoints/
+
+# === Ultralytics/YOLO Artifacts ===
+# Training and detection run outputs (large, reproducible)
+runs/
+# Common weight files
+*.pt
+*.onnx
+*.engine
+*.tflite
+*.savedmodel/
+
+# === Datasets (optional: ignore large raw data) ===
+# Uncomment if you don't want to push datasets
+# CART DATASET.v3-testing.yolov8/train/images/
+# CART DATASET.v3-testing.yolov8/train/labels/
+# CART DATASET.v3-testing.yolov8/valid/images/
+# CART DATASET.v3-testing.yolov8/valid/labels/
+# CART DATASET.v3-testing.yolov8/test/images/
+# CART DATASET.v3-testing.yolov8/test/labels/
+
+# Keep dataset configs but ignore auto-generated caches
+CART DATASET.v3-testing.yolov8/**/Thumbs.db
+CART DATASET.v3-testing.yolov8/**/.DS_Store
+CART DATASET.v3-testing.yolov8/**/.cache/
+
+# === Secrets & Env ===
+.env
+.env.*
+*.secret
+*.key
+*.pem
+
+# === Local media & misc ===
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.mp4
+*.mov
+*.avi
+
+# Allow tracked examples via negation if needed
+# !examples/**/*.jpg
+
+# === Build/Dist ===
+dist/
+build/
+site/
+
+# === Coverage/Reports ===
+.coverage
+coverage.xml
+htmlcov/
+reports/
